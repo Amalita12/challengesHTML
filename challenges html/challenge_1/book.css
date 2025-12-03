@@ -1,0 +1,15 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.child_1{
+    border: 1px solid black;
+    width: 20%; /*la boîte prend 20% de la largeur de la page.*/
+    padding: 1%;
+    background-color: #f7f7f7;
+    text-align: center; /* tout centré*/
+    border-radius: 10px;
+}

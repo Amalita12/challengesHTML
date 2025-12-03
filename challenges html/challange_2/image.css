@@ -1,0 +1,41 @@
+.container {
+    display: flex;
+    justify-content: center; /* centre horizontalement */
+    align-items: center;     /* centre verticalement */
+    height: 100vh;           /* prend toute la hauteur de l'écran */
+    background-color: #f0f2f5; /* fond léger (optionnel) */
+}
+.profile-card {
+    width: 250px;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+   
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* rend la photo ronde */
+    object-fit: cover;
+    margin-bottom: 15px;
+    
+}
+
+.profile-card h2 {
+    margin: 5px 0;
+    font-size: 22px;
+}
+
+.profile-card h4 {
+    
+    color: #777;
+    font-size: 16px;
+}
+
+.profile-card p {
+    font-size: 14px;
+    color: #555;
+}
